@@ -1,0 +1,6 @@
+{{- $title := .Get "title" | default "提示" -}}
+<aside class="custom-panel" role="note">
+  <strong class="custom-panel__title">{{ $title }}</strong>
+  <div class="custom-panel__content">{{ .Inner | markdownify }}</div>
+</aside>
+

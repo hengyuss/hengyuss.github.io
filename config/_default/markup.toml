@@ -1,0 +1,15 @@
+[goldmark]
+  [goldmark.renderer]
+    unsafe = true
+
+[highlight]
+  noClasses = false
+  codeFences = true
+  guessSyntax = true
+  lineNos = true
+  lineNumbersInTable = false
+
+[tableOfContents]
+  startLevel = 2
+  endLevel = 4
+

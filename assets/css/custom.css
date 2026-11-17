@@ -1,0 +1,71 @@
+:root {
+  --blog-panel-border: rgb(var(--color-primary-500));
+  --blog-panel-background: rgb(var(--color-neutral-100));
+  --blog-page-gutter: clamp(1rem, 3vw, 4rem);
+}
+
+.dark {
+  --blog-panel-background: rgb(var(--color-neutral-800));
+}
+
+.custom-panel {
+  margin-block: 1.5rem;
+  padding: 1rem 1.125rem;
+  border-inline-start: 0.25rem solid var(--blog-panel-border);
+  border-radius: 0.5rem;
+  background: var(--blog-panel-background);
+}
+
+.custom-panel__title {
+  display: block;
+  margin-bottom: 0.35rem;
+}
+
+.custom-panel__content > :first-child {
+  margin-top: 0;
+}
+
+.custom-panel__content > :last-child {
+  margin-bottom: 0;
+}
+
+/* Use the available viewport instead of Blowfish's narrow reading column. */
+body {
+  width: 100%;
+  max-width: none !important;
+  padding-inline: var(--blog-page-gutter) !important;
+}
+
+#main-content,
+#main-content > article,
+#main-content .max-w-prose,
+#single_header,
+.article-content,
+#main-content article > footer {
+  width: 100%;
+  max-width: none !important;
+}
+
+/* Let the article take all space left beside the table of contents. */
+#main-content article > section.flex > .max-w-fit {
+  flex: 1 1 0%;
+  width: 100%;
+  max-width: none !important;
+}
+
+/* Keep wide technical content usable on smaller screens. */
+.article-content {
+  overflow-wrap: anywhere;
+}
+
+.article-content table {
+  display: block;
+  width: 100%;
+  overflow-x: auto;
+}
+
+.article-content :where(pre, .highlight) {
+  max-width: 100%;
+  overflow-x: auto;
+}
+
